@@ -1,0 +1,12 @@
+{
+  "appId": "com.bigcatmellow.deadlock",
+  "appName": "Deadlock Companion",
+  "webDir": "www",
+  "server": {
+    "url": "https://bigcatmellow.github.io/deadlock/",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#11161d"
+  }
+}
