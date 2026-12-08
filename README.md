@@ -12,6 +12,7 @@ A central home for turning HTML/CSS/JavaScript projects into installable Android
 | [Morning Edition](apps/morning-edition/) | `com.bigcatmellow.morningedition` | Thin Capacitor shell loading the live GitHub Pages UI | Working build recipe |
 | [Weekend Activities](apps/weekend-activities/) | `com.bigcatmellow.weekendactivities` | Thin Capacitor shell loading the live Weekend Activities GitHub Pages UI | Working build recipe |
 | [StarCraft TMG Companion](apps/starcraft-tmg/) | `com.bigcatmellow.starcrafttmg` | Live-hosted army builder and battle tracker | Android build workflow |
+| [Deadlock Companion](apps/deadlock/) | `com.bigcatmellow.deadlock` | Live-hosted unofficial game companion | Android build workflow |
 
 ## Build an APK
 
