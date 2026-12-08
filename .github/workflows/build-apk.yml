@@ -46,7 +46,7 @@ jobs:
         if: github.event_name != 'workflow_dispatch' || matrix.app == inputs.app
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Set up Java
         if: github.event_name != 'workflow_dispatch' || matrix.app == inputs.app
